@@ -19,7 +19,7 @@ GlycoMS（MALDI-TOF MS の N 型糖鎖アサイン用ウェブアプリ、AI Stu
 | `glyconnect_*.json` | GlyConnect（https://glyconnect.expasy.org/）、release は `manifest.json` の release | CC BY 4.0（GlyGen の license ページの記載による：https://www.glygen.org/license） |
 | `glygen_taxon*.json` | GlyGen（https://www.glygen.org/）API で組成から構造を補完したもの | CC BY 4.0（https://www.glygen.org/license） |
 | 各ファイルの `GlyTouCan` | GlyTouCan（https://glytoucan.org/）のアクセッション | CC BY 4.0（GlyGen の license ページの記載による） |
-| `project_structures.json` | 研究室で決めた代表構造の表 | 公開してよい（作成者の判断） |
+| `project_structures.json` ｜ |
 | `library_*.json`・`structure_geometry_by_id_*.json` | 上の構造から GlycoMS（R 版）が計算した構造図の座標 | 上の出典に従う |
 
 改変：列の選択と名前の変更、JSON への変換、組成の計算と構造図の座標の追加を行った。元データの内容（構造・アクセッション）は変えていない。
