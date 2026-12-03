@@ -5,6 +5,7 @@ GlycoMS（MALDI-TOF MS の N 型糖鎖アサイン用ウェブアプリ、AI Stu
 - `index.json`：使える生物種の一覧（作成日時・件数・git のタグ）
 - `taxon<NCBI Taxonomy ID>/`：その生物種の参照データ（JSON 7 ファイル。`manifest.json` に元ファイル・件数・列）
   - `taxon9606`：Homo sapiens
+  - `taxon9913`：Bos taurus（FBS 由来の糖鎖の確認用）。GlyCosmos の構造のみ。GlyConnect・GlyGen の補完・研究室の代表構造は空（各ファイルの `manifest.json` の note）
 
 データは GlycoMS（R 版）の参照データから機械的に書き出したもの。データを更新するたびに `data-YYYYMMDD-HHMM` のタグを付ける。アプリはタグで固定した版を取り込む。
 

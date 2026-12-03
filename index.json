@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "updated": "2026-12-03 14:11",
+  "updated": "2026-12-03 14:21",
   "taxa": [
     {
       "taxon": 9606,
       "label": "Homo sapiens（ヒト）",
       "path": "taxon9606",
-      "ref": "data-20261203-1411",
+      "ref": "data-20261203-1421",
       "created": "2026-11-30 15:25",
       "rows": {
         "glycosmos": 3661,
@@ -18,6 +18,23 @@
         "structure_assignments": 0
       },
       "note": "同梱データと同じ"
+    },
+    {
+      "taxon": 9913,
+      "label": "Bos taurus（ウシ・FBS 由来の確認用）",
+      "path": "taxon9913",
+      "ref": "data-20261203-1421",
+      "created": "2026-12-03 14:21",
+      "rows": {
+        "glycosmos": 1072,
+        "glyconnect": 0,
+        "glygen": 0,
+        "project_structures": 0,
+        "library": 104,
+        "structure_geometry_by_id": 18,
+        "structure_assignments": 0
+      },
+      "note": "GlyConnect はヒトのみ（R 版の決まり）"
     }
   ]
 }
