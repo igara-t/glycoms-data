@@ -16,7 +16,7 @@ GlycoMS（MALDI-TOF MS の N 型糖鎖アサイン用ウェブアプリ、AI Stu
 | ファイル | 出典 | 利用条件 |
 |---|---|---|
 | `glycosmos_taxon*.json` | GlyCosmos Portal（https://glycosmos.org/）の生物種別の糖鎖一覧。取得日は `manifest.json` の source | CC BY 4.0（https://glycosmos.org/license） |
-| `glyconnect_*.json` | GlyConnect（https://glyconnect.expasy.org/）、release は `manifest.json` の release | CC BY 4.0（GlyGen の license ページの記載による：https://www.glygen.org/license） |
+| `glyconnect_*.json` | GlyConnect（https://glyconnect.expasy.org/）、release は `manifest.json` の release | CC BY 4.0（GlyGen の license ページの記載による：https://www.glygen.org/license） 
 | `glygen_taxon*.json` | GlyGen（https://www.glygen.org/）API で組成から構造を補完したもの | CC BY 4.0（https://www.glygen.org/license） |
 | 各ファイルの `GlyTouCan` | GlyTouCan（https://glytoucan.org/）のアクセッション | CC BY 4.0（GlyGen の license ページの記載による） |
 | `project_structures.json` ｜ |
